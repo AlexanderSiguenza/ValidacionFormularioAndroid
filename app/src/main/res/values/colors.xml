@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="primario">#00695C</color>
+    <color name="primarioOscuro">#003D33</color>
+    <color name="acento">#FF6F00</color>
+    <color name="blanco">#FFFFFF</color>
+
+    <!-- Colores para retroalimentación al usuario -->
+    <color name="exito">#2E7D32</color>     <!-- Verde: todo correcto -->
+    <color name="error">#C62828</color>     <!-- Rojo: hay errores -->
+    <color name="fondo">#F5F5F5</color>
+    <color name="textoTitulo">#212121</color>
+</resources>

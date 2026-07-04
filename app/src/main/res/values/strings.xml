@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Validador de Formulario</string>
+
+    <string name="titulo">Formulario de Registro</string>
+    <string name="hint_nombre">Ingresa tu nombre completo</string>
+    <string name="hint_correo">Ingresa tu correo electrónico</string>
+    <string name="hint_dui">Ingresa tu DUI (Ej. 12345678-9)</string>
+    <string name="validar">Validar</string>
+    <string name="resultado">Resultado:</string>
+
+    <!-- Mensajes de validación -->
+    <string name="error_nombre">El nombre no puede estar vacío</string>
+    <string name="error_correo_vacio">El correo no puede estar vacío</string>
+    <string name="error_correo_formato">El correo no tiene un formato válido</string>
+    <string name="error_dui_vacio">El DUI no puede estar vacío</string>
+    <string name="error_dui_formato">El DUI debe tener el formato 12345678-9</string>
+    <string name="exito">¡Registro válido! Bienvenido/a</string>
+</resources>
